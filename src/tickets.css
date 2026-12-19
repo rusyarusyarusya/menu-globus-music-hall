@@ -1,0 +1,253 @@
+/* The active tab and event dates share the same ticket colours. */
+#events .ev-wrap { padding-inline: var(--pad) }
+#events .ev-toolbar {
+  position: sticky;
+  top: var(--head);
+  z-index: 5;
+  margin-inline: calc(-1 * var(--pad));
+  padding: 14px var(--pad) 10px;
+  background: var(--paper);
+}
+#events .ev-modes button { text-align: center; border-radius: 7px }
+#events .ev-modes button[aria-pressed=true] { background: var(--charcoal); color: var(--paper) }
+#events :is(.ev-open, .ev-icon, .ev-contacts a, .ev-contact button, .ev-contacts summary, .ev-modes button) {
+  scroll-margin-block: 76px 8px;
+}
+#events .ev-card {
+  --stub: clamp(65px, 17vw, 80px);
+  box-shadow: 0 2px 2px #20190b18;
+  border-radius: 11px;
+}
+#events .ev-card::before {
+  width: 14px;
+  height: 100%;
+  inset: 0 auto 0 calc(var(--stub) - 7px);
+  background: radial-gradient(circle at top, var(--paper) 6px, transparent 6.5px),
+              radial-gradient(circle at bottom, var(--paper) 6px, transparent 6.5px);
+  border-radius: 0;
+  pointer-events: none;
+}
+#events .ev-card .ev-open {
+  gap: clamp(13px, 3.6vw, 21px);
+  min-height: 110px;
+}
+#events .ev-card .ev-open:focus-visible {
+  border-radius: 10px;
+  outline: 2px solid var(--paper);
+  outline-offset: -4px;
+}
+#events .ev-card time {
+  width: var(--stub);
+  border-right: 0;
+  padding: 13px 0;
+}
+#events .ev-open time b { font-size: 2.25rem; letter-spacing: -.04em }
+#events .ev-open time span { font: 800 .7rem/1.3 Unbounded, Manrope, sans-serif; letter-spacing: .04em }
+#events .ev-card .ev-name {
+  padding: 15px 0;
+  gap: 4px;
+  max-width: 30ch;
+  text-wrap: pretty;
+}
+#events .ev-card .ev-name small {
+  text-transform: uppercase;
+  line-height: 1.3;
+  font-size: .72rem;
+  letter-spacing: .055em;
+}
+#events .ev-card .ev-name strong {
+  line-height: 1.23;
+  font-size: clamp(1.13rem, 4.85vw, 1.45rem);
+  letter-spacing: -.02em;
+}
+#events .ev-card .ev-name > span { font-size: .85rem; color: #ede4d7; line-height: 1.35 }
+/* Clip a single panel of the poster sheet without stretching it on taller tickets. */
+#events .ev-artwork {
+  position: absolute;
+  inset: 0 0 0 auto;
+  width: clamp(148px, 41%, 235px);
+  isolation: isolate;
+  z-index: -1;
+  pointer-events: none;
+  container-type: size;
+  mask-image: linear-gradient(90deg, transparent 0%, #0005 29%, #000 76%);
+}
+#events .ev-artwork::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--posters) 2% 2% / 206% 206% no-repeat;
+  background-size: max(206%, 310cqh) auto;
+}
+#events :is([data-kind=ribbon],[data-kind=star],[data-kind=flame]) .ev-artwork::after { background-position: 98% 2% }
+#events [data-kind=vinyl] .ev-artwork::after { background-position: 2% 98% }
+#events :is([data-kind=dice],[data-kind=atom],[data-kind=mafia],[data-kind=mix]) .ev-artwork::after {
+  background-position: 98% 98%;
+}
+#events :is([data-kind=stage],[data-kind=karaoke],[data-kind=book]) .ev-artwork::after {
+  background: var(--microphone) 91% center / cover no-repeat;
+}
+#events .ev-card[data-past=true] .ev-artwork { filter: grayscale(.42); opacity: .73 }
+#events .ev-card .ev-like {
+  margin: 4px;
+  align-self: flex-start;
+  border: 0;
+  background: radial-gradient(circle, #0e0c09bf 56%, transparent 59%);
+  backdrop-filter: none;
+  color: white;
+}
+#events .ev-card .ev-like svg { filter: drop-shadow(0 2px 4px #0007) }
+#events .ev-month h2 {
+  display: flex;
+  align-items: baseline;
+  gap: .38em;
+  font-size: clamp(20px, 5.3vw, 26px);
+}
+#events .ev-month h2 span { font: 700 .78em/1 Manrope, sans-serif; letter-spacing: -.03em }
+#events .ev-archive { font-size: 1.45rem }
+#events .ev-empty { margin-block: 30px; color: var(--ink) }
+#events .ev-empty h2 { font-size: 1.16rem; text-transform: none }
+#events .ev-info { margin-bottom: 16px }
+#events #ev-month { text-align: center; font-weight: 800 }
+#events #ev-days button { border-radius: 10px; position: relative; font-size: 1rem }
+#events #ev-days button:disabled { color: #736858 }
+#events #ev-days [data-state=next], #events .ev-legend span:first-child::before {
+  background: var(--yellow);
+  color: var(--charcoal);
+}
+#events #ev-days [data-state=past], #events .ev-legend span:nth-child(2)::before {
+  background: #e0d6bf;
+  color: #524a42;
+}
+#events #ev-days [aria-current] { font-weight: 800; box-shadow: inset 0 0 0 1.5px var(--red) }
+#events .ev-legend { color: #574c40; flex-wrap: wrap; gap: 6px 12px }
+#events .ev-legend #ev-mark::before { display: none }
+#events .ev-legend #ev-mark svg { color: var(--red); fill: var(--red) }
+#events #ev-days [data-marked]::after {
+  content: '';
+  position: absolute;
+  width: 10px;
+  height: 9px;
+  left: calc(50% - 5px);
+  bottom: 2px;
+  background: var(--red);
+  clip-path: polygon(0 31%, 3% 16%, 15% 4%, 31% 1%, 50% 17%, 69% 1%, 85% 4%, 97% 16%, 100% 31%, 95% 49%, 50% 99%, 5% 49%);
+}
+#events #ev-dialog {
+  border-radius: 20px 20px 0 0;
+  border: 0;
+  background: var(--charcoal);
+  scrollbar-width: thin;
+}
+#events #ev-dialog .ev-sheet { --ev-inset: clamp(14px, 4.6vw, 22px); padding-inline: var(--ev-inset) }
+#events .ev-sheet-top {
+  margin: 0 calc(-1 * var(--ev-inset)) 16px;
+  padding: 20px var(--ev-inset);
+  min-height: 144px;
+  background: #100f0d;
+  border-bottom: 1px solid #ffffff24;
+}
+#events .ev-sheet-top .ev-artwork { width: 49%; mask-image: linear-gradient(to right, transparent, black 62%) }
+#events #ev-close { background-color: #110d08e0; position: absolute; right: 11px; top: 11px }
+#events #ev-heading { max-width: 76%; text-wrap: balance }
+#events #ev-heading time {
+  color: var(--charcoal);
+  display: inline-block;
+  transform: rotate(-2deg);
+  background: var(--yellow);
+  font-weight: 800;
+  padding: 3px 7px;
+  text-shadow: none;
+  line-height: 1.35;
+  font-size: .83rem;
+}
+#events #ev-title { margin-top: 10px; font-size: clamp(1.75rem, 8.55vw, 2.28rem); line-height: 1.13 }
+#events .ev-sheet-top[data-past=true] time { background: #decfb5 }
+#events .ev-sheet-top[data-past=true] .ev-artwork { filter: grayscale(.65) }
+#events #ev-detail .ev-address { font-size: .86rem; color: #f2e8d7; line-height: 1.4; gap: 10px }
+#events .ev-address svg { color: var(--yellow) }
+#events .ev-actions { margin-block: 16px }
+#events .ev-actions button { border-radius: 9px; font-weight: 700; text-align: center }
+#events .ev-facts { margin-bottom: 12px }
+#events .ev-facts span { color: var(--paper); font-weight: 700; background: #34312b; border-radius: 6px }
+#events .ev-contact, #events .ev-link, #events .ev-contacts .ev-book { border-radius: 10px }
+#events .ev-contact, #events .ev-contact:first-child { background: var(--panel); border: none }
+#events .ev-contact a { color: #e5dac8; font-size: .84rem; gap: 12px }
+#events .ev-contact a strong, #events .ev-contact:first-child strong { color: var(--paper); margin-block: 1px }
+#events .ev-contacts details {
+  border-top: 1px dashed var(--line);
+  border-bottom: 1px dashed var(--line);
+  padding: 3px 0;
+  margin-top: 5px;
+}
+#events .ev-contacts summary {
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  list-style: none;
+  font-size: .9rem;
+  padding-inline: 4px;
+  font-weight: 700;
+  color: var(--ink);
+}
+#events .ev-contacts summary::-webkit-details-marker { display: none }
+#events .ev-contacts details[open] summary svg { transform: rotate(180deg) }
+#events .ev-contacts details .ev-contact { margin-bottom: 8px }
+#events .ev-visit { justify-content: space-between; flex-wrap: wrap; margin-top: 6px }
+#events .ev-visit button { color: var(--muted); font-size: .85rem }
+#events .ev-contacts .ev-book { text-align: center; color: var(--charcoal); min-height: 50px; font-size: .95rem }
+#events #ev-dialog :is(.ev-contact button, .ev-contacts a, .ev-contacts summary) {
+  scroll-margin-block: 190px 10px;
+}
+#events #ev-detail #ev-add, #events #ev-detail #ev-share { white-space: nowrap }
+@media (max-width: 367px) {
+  #events .ev-modes button { padding-inline: 2px; font-size: .76rem }
+  #events .ev-card { --stub: 57px }
+  #events .ev-card .ev-name small { font-size: .69rem }
+  #events .ev-card .ev-name strong { font-size: 1.03rem }
+  #events .ev-card .ev-like { margin: 5px }
+  #events .ev-card .ev-artwork { width: 134px }
+  #events .ev-legend { font-size: .73rem; column-gap: 8px }
+  #events .ev-actions button:not(.ev-like) svg { display: none }
+  #events #ev-heading time { font-size: .76rem }
+  #events #ev-detail .ev-address { font-size: .81rem }
+}
+@media (max-height: 580px) {
+  #events .ev-toolbar { position: static }
+  #events .ev-sheet-top { min-height: 125px }
+}
+@media (min-width: 640px) {
+  #events #ev-dialog { border-radius: 20px }
+}
+@media (min-width: 780px) {
+  #events .ev-toolbar { justify-content: start; gap: 18px; padding-top: 20px }
+  #events #ev-calendar:not([hidden]) { position: sticky; top: calc(var(--head) + 85px) }
+  #events .ev-card { --stub: 76px }
+  #events .ev-open time b { font-size: 2.5rem }
+}
+@media (hover: hover) {
+  #events .ev-card .ev-like:hover { color: var(--yellow) }
+  #events .ev-contacts .ev-book:hover { background: #ffda6b }
+  #events .ev-open:hover .ev-name strong { color: #fff4cd }
+}
+@media (prefers-reduced-motion: no-preference) {
+  #events .ev-card, #events .ev-actions button, #events #ev-days button, #events .ev-book,
+  #events .ev-modes button, #events .ev-like { transition: transform .15s ease-out, background-color .2s ease }
+  #events .ev-card .ev-artwork::after { transition: transform .4s cubic-bezier(.2,.75,.3,1) }
+  #events .ev-card:has(.ev-open:active) { transform: scale(.98) }
+  #events .ev-actions button:active, #events .ev-like:active, #events .ev-book:active,
+  #events #ev-days button:not(:disabled):active, #events .ev-modes button:active { transform: scale(.93) }
+  #events #ev-dialog[open] { animation: ev-enter .3s cubic-bezier(.16,.84,.26,1) }
+  #events #ev-dialog[open]::backdrop { animation: ev-dim .23s ease-out }
+  #events #ev-dialog[open] .ev-sheet-top .ev-artwork { animation: ev-poster .52s cubic-bezier(.16,.84,.26,1) }
+  #events #ev-dialog[open] #ev-heading time { animation: ev-stamp .36s ease-out }
+  #events #ev-calendar:not([hidden]) #ev-days { animation: ev-dim .2s ease-out }
+  @keyframes ev-enter { from { opacity: .35; transform: translateY(26px) scale(.985) } }
+  @keyframes ev-dim { from { opacity: 0 } }
+  @keyframes ev-poster { from { transform: scale(1.12) translateX(7px) } }
+  @keyframes ev-stamp { from { transform: rotate(-5deg) translateX(-8px); opacity: 0 } }
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  #events .ev-card:has(.ev-open:hover) .ev-artwork::after { transform: scale(1.07) }
+}

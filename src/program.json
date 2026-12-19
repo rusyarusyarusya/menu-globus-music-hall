@@ -1,0 +1,342 @@
+{
+ "venue": {
+  "name": "Globus Music Hall",
+  "city": "Надым",
+  "address": "ул. Заводская, 1/5, ТЦ «Глобус»",
+  "zone": "Asia/Yekaterinburg",
+  "menu": "https://rusyarusyarusya.github.io/menu-globus-music-hall/",
+  "community": "https://vk.ru/globus_nadym",
+  "reservation": "https://vk.ru/app54669084_-203619955",
+  "booking": "+79995900615",
+  "information": "+79175593637",
+  "administrator": "Лилия"
+ },
+ "events": [
+  {
+   "id": "einstein-20261126",
+   "date": "2026-11-26",
+   "title": "Эйнштейн пати",
+   "style": "atom",
+   "group": "Игры",
+   "contacts": [
+    {
+     "kind": "registration",
+     "label": "Зарегистрировать команду",
+     "url": "https://ndm.albertparty.ru/game/30007/register?mode=with_team",
+     "archiveLabel": "Страница игры у организатора",
+     "archiveUrl": "https://ndm.albertparty.ru/game/30007"
+    },
+    {
+     "label": "Сообщество ВКонтакте",
+     "url": "https://vk.ru/einstein_ndm"
+    }
+   ],
+   "isQuiz": true,
+   "format": "Квиз",
+   "host": "einstein",
+   "phoneLabel": "Организатор квиза",
+   "startTime": "19:30",
+   "price": 700,
+   "perPerson": true,
+   "edition": "FUN №149"
+  },
+  {
+   "id": "kulturny-zames-20261127",
+   "date": "2026-11-27",
+   "title": "Культурный замес",
+   "style": "mix",
+   "group": "Игры",
+   "organizer": "Наталья Куклина",
+   "price": 900,
+   "contacts": [
+    {
+     "label": "Сообщество ВКонтакте",
+     "url": "https://vk.ru/muzkviznadym"
+    }
+   ],
+   "isQuiz": true,
+   "format": "Квиз",
+   "host": "kuklina"
+  },
+  {
+   "id": "einstein-20261203",
+   "date": "2026-12-03",
+   "title": "Эйнштейн пати",
+   "style": "atom",
+   "group": "Игры",
+   "contacts": [
+    {
+     "label": "Сообщество ВКонтакте",
+     "url": "https://vk.ru/einstein_ndm"
+    }
+   ],
+   "isQuiz": true,
+   "format": "Квиз",
+   "host": "einstein",
+   "phoneLabel": "Организатор квиза"
+  },
+  {
+   "id": "mafia-20261205",
+   "date": "2026-12-05",
+   "title": "Игра в мафию",
+   "startTime": "19:00",
+   "group": "Игры",
+   "style": "mafia",
+   "host": "mafia",
+   "phoneLabel": "Бронь места на игру",
+   "format": "Игра"
+  },
+  {
+   "id": "literaturny-vecher-20261209",
+   "date": "2026-12-09",
+   "title": "Литературный вечер",
+   "style": "book",
+   "group": "Сцена и музыка",
+   "price": 500,
+   "priceLabel": "Билет",
+   "age": "16+",
+   "note": "Инвестиция в самого важного человека — в себя 💖",
+   "contacts": [
+    {
+     "label": "Билеты у Татьяны Валеевой",
+     "archiveLabel": "Татьяна Валеева · продажа билетов завершена",
+     "url": "https://vk.ru/id23621077"
+    },
+    {
+     "label": "Сообщество ВКонтакте",
+     "url": "https://vk.ru/club229040553"
+    }
+   ],
+   "host": "valeeva",
+   "phoneLabel": "Билеты на вечер"
+  },
+  {
+   "id": "einstein-20261210",
+   "date": "2026-12-10",
+   "title": "Эйнштейн пати",
+   "style": "atom",
+   "group": "Игры",
+   "contacts": [
+    {
+     "label": "Сообщество ВКонтакте",
+     "url": "https://vk.ru/einstein_ndm"
+    }
+   ],
+   "isQuiz": true,
+   "format": "Квиз",
+   "host": "einstein",
+   "phoneLabel": "Организатор квиза"
+  },
+  {
+   "id": "novogodniy-20261211",
+   "date": "2026-12-11",
+   "title": "Новогодний",
+   "style": "star",
+   "group": "Праздничные вечера",
+   "organizer": "Наталья Куклина",
+   "contacts": [
+    {
+     "label": "Сообщество ВКонтакте",
+     "url": "https://vk.ru/muzkviznadym"
+    }
+   ],
+   "host": "kuklina"
+  },
+  {
+   "id": "novogodnee-kazino-20261212",
+   "date": "2026-12-12",
+   "title": "Квиз «Новогоднее казино»",
+   "style": "dice",
+   "group": "Игры",
+   "organizer": "Наталья Буракова",
+   "isQuiz": true,
+   "format": "Квиз",
+   "host": "burakova"
+  },
+  {
+   "id": "standup-20261213",
+   "date": "2026-12-13",
+   "title": "Стендап",
+   "style": "stage",
+   "group": "Сцена и музыка",
+   "contacts": [
+    {
+     "label": "Уточнить запись у площадки",
+     "url": "https://vk.ru/globus_nadym"
+    }
+   ]
+  },
+  {
+   "id": "einstein-20261217",
+   "date": "2026-12-17",
+   "title": "Эйнштейн пати",
+   "style": "atom",
+   "group": "Игры",
+   "contacts": [
+    {
+     "label": "Сообщество ВКонтакте",
+     "url": "https://vk.ru/einstein_ndm"
+    }
+   ],
+   "isQuiz": true,
+   "format": "Квиз",
+   "host": "einstein",
+   "phoneLabel": "Организатор квиза"
+  },
+  {
+   "id": "korporativ-20261218",
+   "date": "2026-12-18",
+   "title": "Корпоратив",
+   "style": "toast",
+   "group": "Корпоративы",
+   "organizer": "Юлия и Андрей",
+   "host": "corporate",
+   "phoneLabel": "Организация и оплата"
+  },
+  {
+   "id": "korporativ-20261219",
+   "date": "2026-12-19",
+   "title": "Корпоратив",
+   "style": "toast",
+   "group": "Корпоративы",
+   "organizer": "Юлия и Андрей",
+   "host": "corporate",
+   "phoneLabel": "Организация и оплата"
+  },
+  {
+   "id": "korporativ-20261225",
+   "date": "2026-12-25",
+   "title": "Корпоратив",
+   "style": "toast",
+   "group": "Корпоративы",
+   "organizer": "Юлия и Андрей",
+   "host": "corporate",
+   "phoneLabel": "Организация и оплата"
+  },
+  {
+   "id": "korporativ-20261226",
+   "date": "2026-12-26",
+   "title": "Корпоратив",
+   "style": "ribbon",
+   "group": "Корпоративы",
+   "organizer": "Наталья Куклина",
+   "contacts": [
+    {
+     "label": "Написать организатору",
+     "url": "https://vk.me/muzkviznadym"
+    }
+   ],
+   "host": "kuklina"
+  },
+  {
+   "id": "korporativ-20261227",
+   "date": "2026-12-27",
+   "title": "Корпоратив",
+   "style": "ribbon",
+   "group": "Корпоративы",
+   "organizer": "Наталья Куклина",
+   "contacts": [
+    {
+     "label": "Написать организатору",
+     "url": "https://vk.me/muzkviznadym"
+    }
+   ],
+   "host": "kuklina"
+  },
+  {
+   "id": "korporativ-20261229",
+   "date": "2026-12-29",
+   "title": "Корпоратив",
+   "style": "toast",
+   "group": "Корпоративы",
+   "organizer": "Юлия и Андрей",
+   "host": "corporate",
+   "phoneLabel": "Организация и оплата"
+  },
+  {
+   "id": "korporativ-20261230",
+   "date": "2026-12-30",
+   "title": "Корпоратив",
+   "style": "ribbon",
+   "group": "Корпоративы",
+   "organizer": "Наталья Куклина",
+   "contacts": [
+    {
+     "label": "Написать организатору",
+     "url": "https://vk.me/muzkviznadym"
+    }
+   ],
+   "host": "kuklina"
+  },
+  {
+   "id": "noch-pravilnoy-muzyki-20270104",
+   "date": "2027-01-04",
+   "title": "Ночь правильной музыки",
+   "style": "vinyl",
+   "group": "Сцена и музыка",
+   "contacts": [
+    {
+     "label": "Организатор во ВКонтакте",
+     "url": "https://vk.ru/krai_yamal"
+    }
+   ]
+  },
+  {
+   "id": "goluboy-ogonyok-20270105",
+   "date": "2027-01-05",
+   "title": "Голубой огонёк",
+   "style": "flame",
+   "group": "Праздничные вечера",
+   "contacts": [
+    {
+     "label": "Сообщество ВКонтакте",
+     "url": "https://vk.ru/muzkviznadym"
+    }
+   ],
+   "host": "kuklina",
+   "phoneLabel": "Запись через Музквиз Надым"
+  },
+  {
+   "id": "karaoke-batl-20270108",
+   "date": "2027-01-08",
+   "title": "Караоке-батл",
+   "style": "karaoke",
+   "group": "Сцена и музыка",
+   "organizer": "Наталья Куклина",
+   "contacts": [
+    {
+     "label": "Написать организатору",
+     "url": "https://vk.me/muzkviznadym"
+    }
+   ],
+   "host": "kuklina"
+  }
+ ],
+ "hosts": {
+  "kuklina": {
+   "name": "Наталья Куклина Тимофеева",
+   "phone": "+79224668461"
+  },
+  "burakova": {
+   "name": "Наталья Буракова",
+   "phone": "+79044752062"
+  },
+  "einstein": {
+   "name": "Эйнштейн пати · Надым",
+   "phone": "+79224623029",
+   "source": "https://ndm.albertparty.ru/"
+  },
+  "valeeva": {
+   "name": "Татьяна Валеева",
+   "phone": "+79044549662",
+   "note": "Также в MAX"
+  },
+  "corporate": {
+   "name": "Юлия и Андрей",
+   "phone": "+79088729696"
+  },
+  "mafia": {
+   "phone": "+79220616713"
+  }
+ }
+}

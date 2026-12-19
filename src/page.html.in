@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#151411">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="Globus Music Hall">
+  <meta property="og:title" content="Globus Music Hall · Меню и афиша в Надыме">
+  <meta property="og:description" content="Выберите блюда и напитки, посмотрите ближайшие события и забронируйте стол.">
+  <meta property="og:image" content="https://rusyarusyarusya.github.io/menu-globus-music-hall/assets/share.jpg">
+  <meta property="og:image:alt" content="Бургер 13 Rules · Globus Music Hall">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://rusyarusyarusya.github.io/menu-globus-music-hall/">
+  <meta name="description" content="Меню, афиша и информация для гостей Globus Music Hall в Надыме.">
+  <title>Globus Music Hall · Меню</title>
+  <link rel="icon" href="assets/icon.png">
+  <link rel="apple-touch-icon" href="assets/touch.png">
+  <style>/* styles */</style>
+</head>
+<body>
+  <a class="skip" href="#main">К содержимому</a>
+  <header class="mast">
+    <div class="wrap mast-in">
+      <a class="brand" href="#menu" data-route="menu">
+        <img src="assets/logo.webp" alt="" width="55" height="55">
+        <span><strong>Globus Music Hall</strong><small>Надым</small></span>
+      </a>
+      <nav class="primary" aria-label="Основные разделы"></nav>
+      <div class="actions">
+        <button class="round search-key" data-route="search" aria-label="Поиск по меню и афише" data-icon="search"></button>
+        <a class="round call" aria-label="Забронировать стол в VK" target="_blank" rel="noopener noreferrer"><span data-icon="calendar-check"></span><b>Бронь</b></a>
+      </div>
+    </div>
+  </header>
+  <main class="wrap" id="main" tabindex="-1">
+    <section id="menu" aria-label="Меню">
+      <h1 class="sr-only">Меню Globus Music Hall</h1>
+      <div class="bill">
+      <div class="feature">
+        <button id="feature-link" aria-live="polite"></button>
+        <button id="present" data-route="surprise" aria-label="Открыть новогоднее предсказание" aria-haspopup="dialog" hidden></button>
+      </div>
+      <div id="playbill"></div>
+      </div>
+      <div id="catalog-nav">
+        <nav id="depts" aria-label="Разделы меню"></nav>
+        <div class="categories">
+          <button class="round all-groups" data-route="categories" data-icon="menu" aria-label="Все разделы меню" title="Все разделы меню"></button>
+          <div class="chips" id="groups" role="group" aria-label="Категории"></div>
+          <button class="round" id="switch-view" aria-label="Компактный список" aria-pressed="false" data-icon="layout-list"></button>
+        </div>
+      </div>
+      <div class="pad" id="catalog"></div>
+    </section>
+    <section id="events" hidden></section>
+    <section id="saved" class="pad inner" hidden></section>
+    <section id="guests" class="pad inner" hidden></section>
+    <section id="search" class="pad" hidden>
+      <h1 class="sr-only">Поиск по меню и афише</h1>
+      <div class="querybar">
+        <div class="query-box"><span data-icon="search"></span>
+          <input type="search" id="query" autocomplete="off" autocorrect="off" spellcheck="false" aria-label="Название блюда, напитка, ингредиент или событие" placeholder="Блюдо, напиток, событие" enterkeyhint="search">
+          <button class="round" id="erase" data-icon="x" aria-label="Очистить запрос" hidden></button>
+        </div>
+        <button class="plain" data-back="menu">Закрыть</button>
+      </div>
+      <p id="matches" aria-live="polite" role="status"></p>
+      <div id="results"></div>
+    </section>
+    <footer class="foot pad">
+      <div>
+        <button data-route="rules">Правила посещения <span data-icon="chevron-right"></span></button>
+        <a class="community" rel="noopener noreferrer" target="_blank">Мы ВКонтакте <span data-icon="arrow-up-right"></span></a>
+        <button data-share>Поделиться меню <span data-icon="share-2"></span></button>
+      </div>
+      <p class="photo-notice"></p>
+      <p>При аллергии или непереносимости продуктов предупредите официанта и уточните состав до заказа.</p>
+      <p>18+ · Продажа алкоголя лицам младше 18 лет запрещена. Чрезмерное употребление алкоголя вредит вашему здоровью.</p>
+      <small id="stamp"></small>
+    </footer>
+  </main>
+  <dialog id="sheet" aria-labelledby="sheet-name"></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <noscript>Чтобы открыть меню и афишу, включите JavaScript. Бумажное меню можно попросить у официанта.</noscript>
+  <script>/* data */</script>
+  <script>/* logic */</script>
+</body>
+</html>
