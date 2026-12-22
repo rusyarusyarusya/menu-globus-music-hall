@@ -42,9 +42,29 @@ function correctLayout(value) {
   return [...value.toLowerCase()].map(c=>to[from.indexOf(c)] ?? c).join('');
 }
 function find(query) {
-  const words=query.split(' ');
+  // Match serving types against the product. A shared section title contains both
+  // "бутылочное" and "баночное", and "б/а" otherwise becomes two single letters.
+  const words=query
+    .replace(/(^| )(?:б а|без алкоголя|безалко)(?= |$)/g,'$1безалкогольное')
+    .replace(/(^| )на р[ао]злив(?:е)?(?= |$)/g,'$1разлив')
+    .replace(/(^| )в ((?:бан|бутыл)к(?:е|ах))(?= |$)/g,'$1$2')
+    .split(' ');
   const rank=item=>norm(item.n).startsWith(query)?0:norm(item.n).includes(query)?1:2;
   return products.filter(item=>words.every(word=>{
+    if (word==='безалкогольное') return item.department==='soft';
+    if (word==='пиво') return ['draft','bottled','soft_g1'].includes(item.category);
+    if (/^р[ао]злив(ное|ной|ные)?$/.test(word)) {
+      return item.category==='draft'||item.id.startsWith('cider_draft-')||item.terms.includes('розлив');
+    }
+    if (item.department==='soft'||item.category==='bottled'||item.category==='sidr') {
+      if (/^(банк(а|е|ах|и)|баночн(ое|ый|ые))$/.test(word)) return item.pack==='Банка';
+      if (/^бутыл(к(а|е|ах|и)|очн(ое|ый|ые))$/.test(word)) {
+        return item.pack==='Бутылка'||item.id.startsWith('sidr_g0-')||item.v?.some(v=>v.pack==='Бутылка');
+      }
+    }
+    if (word==='рич'||word==='rich') return /(^| )(рич|rich)( |$)/.test(item.terms);
+    if (word==='апа'||word==='apa') return /(^| )(апа|apa)( |$)/.test(item.terms);
+    if (word==='ипа'||word==='ipa') return /(^| )(ипа|ipa)( |$)/.test(item.terms);
     if (item.terms.includes(word)) return true;
     const stem=word.replace(/(ыми|ами|ого|ая|ой|ые|ыи|ый|ий|ом|ами|ей|ов|ка|а|и|ы|у|я|о)$/, '');
     return stem.length>=4 && item.terms.split(' ').some(token=>token.startsWith(stem));
@@ -101,7 +121,7 @@ function detail(item) {
     <div class="detail-body">
       <div class="kicker">${esc(label)}</div>
       <h2 id="sheet-name">${esc(item.n)}</h2>
-      <div class="detail-prices">${priceDetails(item)}</div>
+      <div class="detail-prices">${priceDetails(item,true)}</div>
       ${contents}${policy}${disclaimer}${allergy}${ageNote}
     </div>
     <div class="detail-controls">
@@ -184,7 +204,7 @@ function navigate() {
   let route;
   try {route=decodeURIComponent(location.hash.slice(1))||'menu'} catch {route='menu'}
   if (route==='main') {$('#main').focus();return}
-  const item=route.startsWith('item=') && byKey.get(route.slice(5));
+  const item=route.startsWith('item=') && byKey.get(currentId(route.slice(5)));
   const surprise=route==='surprise' && winter.active();
   const estimate=route==='estimate';
   const overlay=item || surprise || estimate || route==='categories';

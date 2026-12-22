@@ -5,7 +5,10 @@ const bill=(()=>{
   try {
     const cached=JSON.parse(sessionStorage.getItem(sessionKey)||'[]');
     for (const [key,qty] of cached) {
-      if(typeof key==='string' && saved.has(key.split('@')[0]) && Number.isInteger(qty) && qty>=0 && qty<=99) quantities.set(key,qty);
+      if (typeof key!=='string' || !Number.isInteger(qty) || qty<0 || qty>99) continue;
+      const [oldId,...variant]=key.split('@');
+      const id=currentId(oldId);
+      if (saved.has(id)) quantities.set([id,...variant].join('@'),qty);
     }
   } catch {}
   function persist(){

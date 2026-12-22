@@ -43,6 +43,9 @@ window.Globus = {icon, toast, go, back};
 
 const products = [];
 const byKey = new Map();
+// Keep shared links, favourites and serving counts when the display name changes.
+const formerIds = new Map();
+const currentId = key => formerIds.get(key) || key;
 const groups = new Map();
 const departments = [
   {id:'kitchen', name:'Кухня', icon:'chef-hat', groups:['burgers','hotdishes','appetizers','salads','fry','desserts','snacks','sauces']},
@@ -69,14 +72,17 @@ function register(group, section) {
     const id = group.id + '-' + slug;
     if (byKey.has(id)) throw Error('Повтор позиции ' + id);
     const note = join([title,group.g === title ? '' : group.g]);
-    const pack=category==='bottled' ? (item.ic==='can'?'Банка':'Бутылка') : '';
+    const pack=item.pack || (category==='bottled' ? ({can:'Банка',bottle:'Бутылка'}[item.ic] || '') : '');
     const taste=[...(item.s||[])].map(x=>({'фильтр.':'фильтрованное','нефильтр.':'нефильтрованное','неосветл.':'неосветлённое','пастериз.':'пастеризованное','непастериз.':'непастеризованное'})[x]||x);
     Object.assign(item,{pack,taste});
     const terms = [pack,...taste,item.n,item.pos,item.d,item.a,item.s?.join(' '),item.li?.join(' '),note,
-      item.v?.map(x=>x.w).join(' ') || item.w, item.nw ? 'новинка новинки':'',
+      item.v?.map(x=>join([x.w,x.pack])).join(' ') || item.w, item.nw ? 'новинка новинки':'',
+      group.id==='soft_g1' ? 'б/а пиво безалкогольное' : '',
+      category==='draft' || category==='bottled' ? 'пиво' : '',
       department === 'soft' ? 'без алкоголя':'', section.id === 'kitchen' ? 'кухня':''];
     Object.assign(item,{id,department,category,note,terms:norm(terms.join(' '))});
     byKey.set(id,item);
+    if (item.oldId) formerIds.set(item.oldId,id);
     products.push(item);
   }
 }
@@ -88,7 +94,7 @@ cork.d='За каждую бутылку, банку, пакет или друг
 cork.terms += ' свои напитки алкоголь вода за емкость';
 function readSaved() {
   try {
-    return new Set(JSON.parse(localStorage.getItem(savedKey) || '[]').filter(key=>byKey.has(key)));
+    return new Set(JSON.parse(localStorage.getItem(savedKey) || '[]').map(currentId).filter(key=>byKey.has(key)));
   } catch { return new Set() }
 }
 let saved = readSaved();
@@ -129,8 +135,8 @@ function picture(item,full=false) {
   const src = full ? IMG[key] : (THUMBS[key] || IMG[key]);
   return `<img class="photo-${item.img}" alt="" src="${src}" loading="${full?'eager':'lazy'}" decoding="async">`;
 }
-function priceDetails(item) {
-  if (item.v) return item.v.map(option=>`<span class="cost"><span>${esc(option.w)}</span><b>${money(option.p)}</b></span>`).join('');
+function priceDetails(item,showPack=false) {
+  if (item.v) return item.v.map(option=>`<span class="cost"><span>${esc(join([option.w,showPack && option.pack]))}</span><b>${money(option.p)}</b></span>`).join('');
   return `<span class="cost"><span>${esc(item.w)}</span><b>${money(item.p)}</b></span>`;
 }
 // Keep Russian one-letter prepositions and conjunctions with the next word when space allows.
