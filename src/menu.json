@@ -22,7 +22,8 @@
         "нефильтр."
        ],
        "ic": "glass",
-       "tone": "wheat"
+       "tone": "wheat",
+       "img": "beer-wheat"
       },
       {
        "n": "Крюгер Бархатное",
@@ -37,7 +38,8 @@
         "фильтр."
        ],
        "ic": "glass",
-       "tone": "dark"
+       "tone": "dark",
+       "img": "beer-dark"
       },
       {
        "n": "Немецкое Крюгер",
@@ -52,7 +54,8 @@
         "фильтр."
        ],
        "ic": "glass",
-       "tone": "gold"
+       "tone": "gold",
+       "img": "beer-light"
       },
       {
        "n": "Джоус Бланш",
@@ -67,7 +70,8 @@
        ],
        "a": "4,5%",
        "ic": "glass",
-       "tone": "wheat"
+       "tone": "wheat",
+       "img": "beer-wheat"
       },
       {
        "n": "Джоус Овсяный Стаут",
@@ -82,7 +86,8 @@
        ],
        "a": "5,2%",
        "ic": "glass",
-       "tone": "stout"
+       "tone": "stout",
+       "img": "beer-dark"
       },
       {
        "n": "Джоус Лагер",
@@ -97,7 +102,8 @@
        ],
        "a": "5,3%",
        "ic": "glass",
-       "tone": "gold"
+       "tone": "gold",
+       "img": "beer-light"
       },
       {
        "n": "Джоус Нитро Стаут",
@@ -112,7 +118,8 @@
        ],
        "a": "6%",
        "ic": "glass",
-       "tone": "stout"
+       "tone": "stout",
+       "img": "beer-dark"
       },
       {
        "n": "Джоус Пилс",
@@ -127,7 +134,8 @@
        ],
        "a": "5%",
        "ic": "glass",
-       "tone": "gold"
+       "tone": "gold",
+       "img": "beer-light"
       },
       {
        "n": "Вайцен",
@@ -142,7 +150,8 @@
        ],
        "a": "5,6%",
        "ic": "glass",
-       "tone": "wheat"
+       "tone": "wheat",
+       "img": "beer-wheat"
       },
       {
        "n": "Атомная Прачечная ИПА",
@@ -157,7 +166,8 @@
        ],
        "a": "7%",
        "ic": "glass",
-       "tone": "gold"
+       "tone": "gold",
+       "img": "beer-amber-ipa"
       },
       {
        "n": "СССР Кроп",
@@ -172,7 +182,8 @@
         "непастериз."
        ],
        "ic": "glass",
-       "tone": "gold"
+       "tone": "gold",
+       "img": "beer-light"
       },
       {
        "n": "Ирландский Эль Бочкари",
@@ -186,7 +197,8 @@
         "фильтр."
        ],
        "ic": "glass",
-       "tone": "dark"
+       "tone": "dark",
+       "img": "beer-dark"
       },
       {
        "n": "Рэд Видоу",
@@ -201,7 +213,8 @@
        ],
        "a": "7%",
        "ic": "glass",
-       "tone": "hazy"
+       "tone": "hazy",
+       "img": "beer-amber-ipa"
       },
       {
        "n": "Джоус Кёльш",
@@ -216,7 +229,8 @@
        ],
        "a": "5,1%",
        "ic": "glass",
-       "tone": "gold"
+       "tone": "gold",
+       "img": "beer-light"
       },
       {
        "n": "Бочкари Чешское элитное",
@@ -231,7 +245,8 @@
        ],
        "a": "4,7%",
        "ic": "glass",
-       "tone": "gold"
+       "tone": "gold",
+       "img": "beer-light"
       },
       {
        "n": "Башня варит сливочное",
@@ -245,7 +260,8 @@
         "непастериз."
        ],
        "ic": "glass",
-       "tone": "hazy"
+       "tone": "hazy",
+       "img": "beer-wheat"
       },
       {
        "n": "Шихан",
@@ -259,7 +275,8 @@
         "светлое"
        ],
        "ic": "glass",
-       "tone": "gold"
+       "tone": "gold",
+       "img": "beer-light"
       },
       {
        "n": "Крайсберг Вкус 90-х",
@@ -274,7 +291,8 @@
         "живое"
        ],
        "ic": "glass",
-       "tone": "gold"
+       "tone": "gold",
+       "img": "beer-light"
       },
       {
        "n": "Джавс Сомнамбула",
@@ -285,7 +303,8 @@
        "alcohol": true,
        "nw": true,
        "ic": "glass",
-       "tone": "gold"
+       "tone": "gold",
+       "img": "beer-amber-ipa"
       },
       {
        "n": "Джоус АПА",
@@ -301,7 +320,8 @@
        ],
        "a": "5,5%",
        "ic": "glass",
-       "tone": "gold"
+       "tone": "gold",
+       "img": "beer-amber-ipa"
       },
       {
        "n": "Джоус Мюних Хеллес",
@@ -317,7 +337,8 @@
        ],
        "a": "4,5%",
        "ic": "glass",
-       "tone": "gold"
+       "tone": "gold",
+       "img": "beer-light"
       }
      ]
     }
@@ -341,7 +362,8 @@
        "p": 250,
        "alcohol": true,
        "ic": "glass",
-       "tone": "cherry"
+       "tone": "cherry",
+       "img": "beer-cherry"
       },
       {
        "n": "Сидр яблочный полусухой",
@@ -352,7 +374,8 @@
        "alcohol": true,
        "a": "5%",
        "ic": "glass",
-       "tone": "cider"
+       "tone": "cider",
+       "img": "cider-apple"
       }
      ],
      "sl": "Разлив"
@@ -369,7 +392,8 @@
        "p": 320,
        "alcohol": true,
        "ic": "bottle",
-       "tone": "cider"
+       "tone": "cider",
+       "img": "cider-apple"
       },
       {
        "n": "Imperial Garden Гранат, сладкий",
@@ -379,7 +403,8 @@
        "p": 320,
        "alcohol": true,
        "ic": "bottle",
-       "tone": "ruby"
+       "tone": "ruby",
+       "img": "beer-cherry"
       },
       {
        "n": "Imperial Garden Вишня, сладкий",
@@ -389,7 +414,8 @@
        "p": 320,
        "alcohol": true,
        "ic": "bottle",
-       "tone": "cherry"
+       "tone": "cherry",
+       "img": "beer-cherry"
       }
      ],
      "sl": "Бутылки"
@@ -417,7 +443,8 @@
         "пшеничное"
        ],
        "ic": "bottle",
-       "tone": "wheat"
+       "tone": "wheat",
+       "img": "beer-wheat"
       },
       {
        "n": "Кроп СССР",
@@ -430,7 +457,8 @@
         "светлое"
        ],
        "ic": "bottle",
-       "tone": "gold"
+       "tone": "gold",
+       "img": "beer-light"
       },
       {
        "n": "Вкус 90-х, Крайсберг",
@@ -443,7 +471,8 @@
         "светлое"
        ],
        "ic": "bottle",
-       "tone": "gold"
+       "tone": "gold",
+       "img": "beer-light"
       },
       {
        "n": "Мексиканский лагер",
@@ -456,7 +485,8 @@
         "лагер"
        ],
        "ic": "bottle",
-       "tone": "gold"
+       "tone": "gold",
+       "img": "beer-light"
       },
       {
        "n": "Хаджохское",
@@ -472,7 +502,8 @@
         "живое"
        ],
        "ic": "bottle",
-       "tone": "gold"
+       "tone": "gold",
+       "img": "beer-light"
       }
      ],
      "sl": "Юг"
@@ -494,7 +525,8 @@
        ],
        "a": "6,6%",
        "ic": "bottle",
-       "tone": "wheat"
+       "tone": "wheat",
+       "img": "beer-amber-ipa"
       },
       {
        "n": "Ирландский Эль Шемрок",
@@ -508,7 +540,8 @@
         "фильтр."
        ],
        "ic": "bottle",
-       "tone": "dark"
+       "tone": "dark",
+       "img": "beer-dark"
       },
       {
        "n": "Вайцберг Мохито",
@@ -521,7 +554,8 @@
         "нефильтр."
        ],
        "ic": "bottle",
-       "tone": "mojito"
+       "tone": "mojito",
+       "img": "beer-wheat"
       },
       {
        "n": "Вайцберг Малина",
@@ -535,7 +569,8 @@
         "нефильтр."
        ],
        "ic": "bottle",
-       "tone": "raspberry"
+       "tone": "raspberry",
+       "img": "beer-cherry"
       },
       {
        "n": "Волковская пивоварня Мичелада",
@@ -549,7 +584,8 @@
         "нефильтр."
        ],
        "ic": "can",
-       "tone": "hazy"
+       "tone": "hazy",
+       "img": "beer-tomato"
       },
       {
        "n": "Волковская пивоварня Вишнёвый эль",
@@ -563,7 +599,8 @@
         "нефильтр."
        ],
        "ic": "can",
-       "tone": "cherry"
+       "tone": "cherry",
+       "img": "beer-cherry"
       },
       {
        "n": "Чиллит Манго / маракуйя",
@@ -576,7 +613,8 @@
         "фруктовое"
        ],
        "ic": "bottle",
-       "tone": "orange"
+       "tone": "orange",
+       "img": "beer-tropical"
       },
       {
        "n": "Чиллит Дыня / клубника",
@@ -589,7 +627,8 @@
         "фруктовое"
        ],
        "ic": "bottle",
-       "tone": "melon"
+       "tone": "melon",
+       "img": "beer-cherry"
       },
       {
        "n": "Бархатное Фирменное",
@@ -602,7 +641,8 @@
         "тёмное"
        ],
        "ic": "bottle",
-       "tone": "dark"
+       "tone": "dark",
+       "img": "beer-dark"
       },
       {
        "n": "Богемское",
@@ -616,7 +656,8 @@
         "фильтр."
        ],
        "ic": "bottle",
-       "tone": "gold"
+       "tone": "gold",
+       "img": "beer-light"
       },
       {
        "n": "Шихан",
@@ -630,7 +671,8 @@
        ],
        "a": "4,7%",
        "ic": "bottle",
-       "tone": "gold"
+       "tone": "gold",
+       "img": "beer-light"
       },
       {
        "n": "Томато Гозе",
@@ -643,7 +685,8 @@
         "томатное"
        ],
        "ic": "can",
-       "tone": "tomato"
+       "tone": "tomato",
+       "img": "beer-tomato"
       },
       {
        "n": "Чешское",
@@ -654,7 +697,8 @@
        "alcohol": true,
        "ic": "bottle",
        "tone": "gold",
-       "s": []
+       "s": [],
+       "img": "beer-light"
       },
       {
        "n": "Крушовице",
@@ -669,7 +713,8 @@
         "фильтр."
        ],
        "ic": "bottle",
-       "tone": "gold"
+       "tone": "gold",
+       "img": "beer-light"
       },
       {
        "n": "Де Мексико Трес Бандитос",
@@ -684,7 +729,8 @@
         "фильтр."
        ],
        "ic": "bottle",
-       "tone": "gold"
+       "tone": "gold",
+       "img": "beer-light"
       },
       {
        "n": "Бела Пена Бланш",
@@ -699,7 +745,8 @@
         "нефильтр."
        ],
        "ic": "bottle",
-       "tone": "hazy"
+       "tone": "hazy",
+       "img": "beer-wheat"
       },
       {
        "n": "Томск Немецкое",
@@ -712,7 +759,8 @@
         "светлое"
        ],
        "ic": "bottle",
-       "tone": "gold"
+       "tone": "gold",
+       "img": "beer-light"
       }
      ],
      "sl": "Алтай / Крюгер"
@@ -734,7 +782,8 @@
        ],
        "a": "10,5%",
        "ic": "bottle",
-       "tone": "stout"
+       "tone": "stout",
+       "img": "beer-dark"
       },
       {
        "n": "Ищу Человека",
@@ -749,7 +798,8 @@
        ],
        "a": "5,2%",
        "ic": "bottle",
-       "tone": "dark"
+       "tone": "dark",
+       "img": "beer-dark"
       },
       {
        "n": "Грёзы",
@@ -764,7 +814,8 @@
        ],
        "a": "4,5%",
        "ic": "can",
-       "tone": "hazy"
+       "tone": "hazy",
+       "img": "beer-amber-ipa"
       },
       {
        "n": "Холи Дарк",
@@ -779,7 +830,8 @@
        ],
        "a": "8%",
        "ic": "bottle",
-       "tone": "stout"
+       "tone": "stout",
+       "img": "beer-dark"
       },
       {
        "n": "Джоус Бланш",
@@ -794,7 +846,8 @@
        ],
        "a": "4,5%",
        "ic": "bottle",
-       "tone": "wheat"
+       "tone": "wheat",
+       "img": "beer-wheat"
       },
       {
        "n": "Джоус Лост Пампкинс",
@@ -805,7 +858,8 @@
        "alcohol": true,
        "ic": "bottle",
        "tone": "honey",
-       "s": []
+       "s": [],
+       "img": "beer-amber-ipa"
       },
       {
        "n": "Рэд Видоу",
@@ -820,7 +874,8 @@
        ],
        "a": "7%",
        "ic": "bottle",
-       "tone": "hazy"
+       "tone": "hazy",
+       "img": "beer-amber-ipa"
       },
       {
        "n": "Сауэр Бриз 1",
@@ -835,7 +890,8 @@
        ],
        "a": "4%",
        "ic": "bottle",
-       "tone": "hazy"
+       "tone": "hazy",
+       "img": "beer-tropical"
       },
       {
        "n": "Джоус Мюних Хеллес",
@@ -850,7 +906,8 @@
        ],
        "a": "4,5%",
        "ic": "bottle",
-       "tone": "gold"
+       "tone": "gold",
+       "img": "beer-light"
       },
       {
        "n": "Джоус Кельш",
@@ -865,7 +922,8 @@
        ],
        "a": "5,1%",
        "ic": "bottle",
-       "tone": "gold"
+       "tone": "gold",
+       "img": "beer-light"
       },
       {
        "n": "Джоус Лагер",
@@ -880,7 +938,8 @@
        ],
        "a": "5,3%",
        "ic": "bottle",
-       "tone": "gold"
+       "tone": "gold",
+       "img": "beer-light"
       },
       {
        "n": "Джоус Нитро Стаут",
@@ -895,7 +954,8 @@
        ],
        "a": "6%",
        "ic": "can",
-       "tone": "stout"
+       "tone": "stout",
+       "img": "beer-dark"
       },
       {
        "n": "Джоус Пилс",
@@ -910,7 +970,8 @@
        ],
        "a": "5%",
        "ic": "bottle",
-       "tone": "gold"
+       "tone": "gold",
+       "img": "beer-light"
       },
       {
        "n": "Вайцен",
@@ -925,7 +986,8 @@
        ],
        "a": "5,6%",
        "ic": "bottle",
-       "tone": "wheat"
+       "tone": "wheat",
+       "img": "beer-wheat"
       },
       {
        "n": "Васька Вишнёвый лагер",
@@ -939,7 +1001,8 @@
         "лагер"
        ],
        "ic": "bottle",
-       "tone": "cherry"
+       "tone": "cherry",
+       "img": "beer-cherry"
       },
       {
        "n": "Васька Чёрное",
@@ -953,7 +1016,8 @@
         "нефильтр."
        ],
        "ic": "bottle",
-       "tone": "dark"
+       "tone": "dark",
+       "img": "beer-dark"
       },
       {
        "n": "Коникс Бора Бора",
@@ -968,7 +1032,8 @@
        ],
        "a": "5,5%",
        "ic": "bottle",
-       "tone": "gold"
+       "tone": "gold",
+       "img": "beer-tropical"
       },
       {
        "n": "Помидоро",
@@ -982,7 +1047,8 @@
        ],
        "a": "5%",
        "ic": "can",
-       "tone": "cherry"
+       "tone": "cherry",
+       "img": "beer-tomato"
       },
       {
        "n": "Шери Черри",
@@ -995,7 +1061,8 @@
         "фруктовое"
        ],
        "ic": "bottle",
-       "tone": "cherry"
+       "tone": "cherry",
+       "img": "beer-cherry"
       },
       {
        "n": "Блю Манки Белый эль",
@@ -1010,7 +1077,8 @@
        ],
        "a": "5,4%",
        "ic": "bottle",
-       "tone": "gold"
+       "tone": "gold",
+       "img": "beer-wheat"
       },
       {
        "n": "Милк Амнезия Тропик",
@@ -1025,7 +1093,8 @@
        ],
        "a": "5,5%",
        "ic": "bottle",
-       "tone": "gold"
+       "tone": "gold",
+       "img": "beer-tropical"
       },
       {
        "n": "Джавс Хэппи Нью Бриз",
@@ -1036,7 +1105,8 @@
        "alcohol": true,
        "nw": true,
        "ic": "can",
-       "tone": "gold"
+       "tone": "gold",
+       "img": "beer-tropical"
       },
       {
        "n": "Джавс энд Джус",
@@ -1051,7 +1121,8 @@
        ],
        "a": "6,5%",
        "ic": "bottle",
-       "tone": "hazy"
+       "tone": "hazy",
+       "img": "beer-tropical"
       },
       {
        "n": "Джоус Овсяный Стаут",
@@ -1067,7 +1138,8 @@
        ],
        "a": "5,2%",
        "ic": "bottle",
-       "tone": "stout"
+       "tone": "stout",
+       "img": "beer-dark"
       },
       {
        "n": "Джавс Сомнамбула",
@@ -1078,7 +1150,8 @@
        "alcohol": true,
        "nw": true,
        "ic": "bottle",
-       "tone": "gold"
+       "tone": "gold",
+       "img": "beer-amber-ipa"
       },
       {
        "n": "Сауэр Бриз Манго",
@@ -1094,7 +1167,8 @@
        ],
        "a": "4,5%",
        "ic": "bottle",
-       "tone": "orange"
+       "tone": "orange",
+       "img": "beer-tropical"
       },
       {
        "n": "Джоус АПА",
@@ -1110,7 +1184,8 @@
        ],
        "a": "5,5%",
        "ic": "bottle",
-       "tone": "gold"
+       "tone": "gold",
+       "img": "beer-amber-ipa"
       },
       {
        "n": "Джоус Империал Портер",
@@ -1126,7 +1201,8 @@
        ],
        "a": "9%",
        "ic": "bottle",
-       "tone": "stout"
+       "tone": "stout",
+       "img": "beer-dark"
       },
       {
        "n": "Джавс Ханами",
@@ -1137,7 +1213,8 @@
        "alcohol": true,
        "nw": true,
        "ic": "bottle",
-       "tone": "gold"
+       "tone": "gold",
+       "img": "beer-cherry"
       },
       {
        "n": "Джоус Марцен",
@@ -1148,7 +1225,8 @@
        "alcohol": true,
        "nw": true,
        "ic": "bottle",
-       "tone": "honey"
+       "tone": "honey",
+       "img": "beer-amber-ipa"
       },
       {
        "n": "Атомная прачечная IPA",
@@ -1164,7 +1242,8 @@
        ],
        "a": "7%",
        "ic": "bottle",
-       "tone": "gold"
+       "tone": "gold",
+       "img": "beer-amber-ipa"
       },
       {
        "n": "Джоус Лагер Белоярский",
@@ -1175,7 +1254,8 @@
        "alcohol": true,
        "nw": true,
        "ic": "glass",
-       "tone": "gold"
+       "tone": "gold",
+       "img": "beer-light"
       },
       {
        "n": "Джавс Вайцен Дункел",
@@ -1190,7 +1270,8 @@
         "пшеничное"
        ],
        "ic": "bottle",
-       "tone": "dark"
+       "tone": "dark",
+       "img": "beer-dark"
       }
      ]
     }
@@ -1224,7 +1305,8 @@
         }
        ],
        "ic": "spiritbottle",
-       "tone": "clear"
+       "tone": "clear",
+       "img": "spirit-clear"
       },
       {
        "n": "Хаски",
@@ -1244,7 +1326,8 @@
         }
        ],
        "ic": "spiritbottle",
-       "tone": "clear"
+       "tone": "clear",
+       "img": "spirit-clear"
       },
       {
        "n": "Мамонт",
@@ -1268,7 +1351,8 @@
         }
        ],
        "ic": "spiritbottle",
-       "tone": "clear"
+       "tone": "clear",
+       "img": "spirit-clear"
       },
       {
        "n": "Данска Водка",
@@ -1278,7 +1362,8 @@
        "p": 2500,
        "alcohol": true,
        "ic": "spiritbottle",
-       "tone": "clear"
+       "tone": "clear",
+       "img": "spirit-clear"
       },
       {
        "n": "Абсолют",
@@ -1302,7 +1387,8 @@
         }
        ],
        "ic": "spiritbottle",
-       "tone": "clear"
+       "tone": "clear",
+       "img": "spirit-clear"
       },
       {
        "n": "Царская Золотая",
@@ -1326,7 +1412,8 @@
         }
        ],
        "ic": "spiritbottle",
-       "tone": "clear"
+       "tone": "clear",
+       "img": "spirit-clear"
       },
       {
        "n": "Царская Оригинальная",
@@ -1346,7 +1433,8 @@
         }
        ],
        "ic": "spiritbottle",
-       "tone": "clear"
+       "tone": "clear",
+       "img": "spirit-clear"
       }
      ],
      "sl": "Водка"
@@ -1381,7 +1469,8 @@
         }
        ],
        "ic": "spiritbottle",
-       "tone": "amber"
+       "tone": "amber",
+       "img": "whiskey"
       },
       {
        "n": "Бэллс Ориджинал",
@@ -1391,7 +1480,8 @@
        "p": 2800,
        "alcohol": true,
        "ic": "spiritbottle",
-       "tone": "amber"
+       "tone": "amber",
+       "img": "whiskey"
       },
       {
        "n": "Харатс",
@@ -1401,7 +1491,8 @@
        "p": 2500,
        "alcohol": true,
        "ic": "spiritbottle",
-       "tone": "amber"
+       "tone": "amber",
+       "img": "whiskey"
       },
       {
        "n": "Джемесон",
@@ -1411,7 +1502,8 @@
        "p": 4500,
        "alcohol": true,
        "ic": "spiritbottle",
-       "tone": "amber"
+       "tone": "amber",
+       "img": "whiskey"
       },
       {
        "n": "Дюарс Белая Этикетка",
@@ -1421,7 +1513,8 @@
        "p": 3300,
        "alcohol": true,
        "ic": "spiritbottle",
-       "tone": "amber"
+       "tone": "amber",
+       "img": "whiskey"
       },
       {
        "n": "Вильям Лоусонс",
@@ -1445,7 +1538,8 @@
         }
        ],
        "ic": "spiritbottle",
-       "tone": "amber"
+       "tone": "amber",
+       "img": "whiskey"
       },
       {
        "n": "Фоулерс",
@@ -1455,7 +1549,8 @@
        "p": 1300,
        "alcohol": true,
        "ic": "spiritbottle",
-       "tone": "amber"
+       "tone": "amber",
+       "img": "whiskey"
       },
       {
        "n": "Бурбон Холи Ган",
@@ -1465,7 +1560,8 @@
        "p": 1800,
        "alcohol": true,
        "ic": "spiritbottle",
-       "tone": "amber"
+       "tone": "amber",
+       "img": "whiskey"
       },
       {
        "n": "Джек Дэниелс Теннесси Фаэр",
@@ -1485,7 +1581,8 @@
         }
        ],
        "ic": "spiritbottle",
-       "tone": "amber"
+       "tone": "amber",
+       "img": "whiskey"
       },
       {
        "n": "Чивас Ригал 12 лет",
@@ -1505,7 +1602,8 @@
         }
        ],
        "ic": "spiritbottle",
-       "tone": "amber"
+       "tone": "amber",
+       "img": "whiskey"
       },
       {
        "n": "Джонни Уокер Рэд Лейбл",
@@ -1515,7 +1613,8 @@
        "p": 3500,
        "alcohol": true,
        "ic": "spiritbottle",
-       "tone": "amber"
+       "tone": "amber",
+       "img": "whiskey"
       },
       {
        "n": "Бушмиллз Ориджинал",
@@ -1525,7 +1624,8 @@
        "p": 4500,
        "alcohol": true,
        "ic": "spiritbottle",
-       "tone": "amber"
+       "tone": "amber",
+       "img": "whiskey"
       }
      ],
      "sl": "Виски"
@@ -1552,7 +1652,8 @@
         }
        ],
        "ic": "spiritbottle",
-       "tone": "cognac"
+       "tone": "cognac",
+       "img": "brandy"
       },
       {
        "n": "Курвуазье VSOP — 4 года",
@@ -1562,7 +1663,8 @@
        "p": 12500,
        "alcohol": true,
        "ic": "spiritbottle",
-       "tone": "cognac"
+       "tone": "cognac",
+       "img": "brandy"
       },
       {
        "n": "Мартель VSOP — 4 года",
@@ -1572,7 +1674,8 @@
        "p": 10500,
        "alcohol": true,
        "ic": "spiritbottle",
-       "tone": "cognac"
+       "tone": "cognac",
+       "img": "brandy"
       },
       {
        "n": "Хеннесси VSOP — 4 года",
@@ -1582,7 +1685,8 @@
        "p": 13500,
        "alcohol": true,
        "ic": "spiritbottle",
-       "tone": "cognac"
+       "tone": "cognac",
+       "img": "brandy"
       },
       {
        "n": "Лезгинка",
@@ -1602,7 +1706,8 @@
         }
        ],
        "ic": "spiritbottle",
-       "tone": "cognac"
+       "tone": "cognac",
+       "img": "brandy"
       },
       {
        "n": "Старейшина — 5 лет",
@@ -1622,7 +1727,8 @@
         }
        ],
        "ic": "spiritbottle",
-       "tone": "cognac"
+       "tone": "cognac",
+       "img": "brandy"
       },
       {
        "n": "Старейшина Энолоджикал — 7 лет",
@@ -1646,7 +1752,8 @@
         }
        ],
        "ic": "spiritbottle",
-       "tone": "cognac"
+       "tone": "cognac",
+       "img": "brandy"
       },
       {
        "n": "Кизлярский — 5 лет",
@@ -1666,7 +1773,8 @@
         }
        ],
        "ic": "spiritbottle",
-       "tone": "cognac"
+       "tone": "cognac",
+       "img": "brandy"
       },
       {
        "n": "Коктебель — 7 лет",
@@ -1676,7 +1784,8 @@
        "p": 2100,
        "alcohol": true,
        "ic": "spiritbottle",
-       "tone": "cognac"
+       "tone": "cognac",
+       "img": "brandy"
       }
      ],
      "sl": "Коньяк"
@@ -1703,7 +1812,8 @@
         }
        ],
        "ic": "spiritbottle",
-       "tone": "rum"
+       "tone": "rum",
+       "img": "rum"
       },
       {
        "n": "Барсело Аньехо",
@@ -1723,7 +1833,8 @@
         }
        ],
        "ic": "spiritbottle",
-       "tone": "rum"
+       "tone": "rum",
+       "img": "rum"
       },
       {
        "n": "Бакарди Карта Бланка",
@@ -1743,7 +1854,8 @@
         }
        ],
        "ic": "spiritbottle",
-       "tone": "rum"
+       "tone": "rum",
+       "img": "spirit-clear"
       },
       {
        "n": "Оакхарт Ориджинал Голд",
@@ -1753,7 +1865,8 @@
        "p": 4800,
        "alcohol": true,
        "ic": "spiritbottle",
-       "tone": "rum"
+       "tone": "rum",
+       "img": "rum"
       },
       {
        "n": "Вьехо де Кальдас Робле Бланко",
@@ -1763,7 +1876,8 @@
        "p": 3200,
        "alcohol": true,
        "ic": "spiritbottle",
-       "tone": "rum"
+       "tone": "rum",
+       "img": "spirit-clear"
       },
       {
        "n": "Вьехо де Кальдас Хуан де ла Крус — 5 лет",
@@ -1773,7 +1887,8 @@
        "p": 4200,
        "alcohol": true,
        "ic": "spiritbottle",
-       "tone": "rum"
+       "tone": "rum",
+       "img": "rum"
       },
       {
        "n": "Капитан Морган Дарк Рам",
@@ -1783,7 +1898,8 @@
        "p": 3800,
        "alcohol": true,
        "ic": "spiritbottle",
-       "tone": "rum"
+       "tone": "rum",
+       "img": "rum"
       }
      ],
      "sl": "Ром"
@@ -1800,7 +1916,8 @@
        "p": 4800,
        "alcohol": true,
        "ic": "spiritbottle",
-       "tone": "amber"
+       "tone": "amber",
+       "img": "tequila"
       },
       {
        "n": "Брум",
@@ -1810,7 +1927,8 @@
        "p": 2000,
        "alcohol": true,
        "ic": "spiritbottle",
-       "tone": "clear"
+       "tone": "clear",
+       "img": "spirit-clear"
       },
       {
        "n": "Босфорд",
@@ -1830,7 +1948,8 @@
         }
        ],
        "ic": "spiritbottle",
-       "tone": "clear"
+       "tone": "clear",
+       "img": "spirit-clear"
       },
       {
        "n": "Ольмека Сильвер",
@@ -1840,7 +1959,8 @@
        "p": 4000,
        "alcohol": true,
        "ic": "spiritbottle",
-       "tone": "clear"
+       "tone": "clear",
+       "img": "spirit-clear"
       }
      ],
      "sl": "Джин / текила"
@@ -1857,7 +1977,8 @@
        "p": 3800,
        "alcohol": true,
        "ic": "spiritbottle",
-       "tone": "amber"
+       "tone": "amber",
+       "img": "bitter"
       },
       {
        "n": "Кампари",
@@ -1877,7 +1998,8 @@
         }
        ],
        "ic": "spiritbottle",
-       "tone": "amber"
+       "tone": "amber",
+       "img": "aperitif"
       },
       {
        "n": "Апероль",
@@ -1897,7 +2019,8 @@
         }
        ],
        "ic": "spiritbottle",
-       "tone": "amber"
+       "tone": "amber",
+       "img": "aperitif"
       },
       {
        "n": "Моцарт Чоколейт Крим",
@@ -1907,7 +2030,8 @@
        "p": 3500,
        "alcohol": true,
        "ic": "spiritbottle",
-       "tone": "amber"
+       "tone": "amber",
+       "img": "cream-liqueur"
       },
       {
        "n": "Бейлис Ориджинал",
@@ -1927,7 +2051,8 @@
         }
        ],
        "ic": "spiritbottle",
-       "tone": "amber"
+       "tone": "amber",
+       "img": "cream-liqueur"
       }
      ],
      "sl": "Ликёры"
@@ -1944,7 +2069,8 @@
        "p": 2700,
        "alcohol": true,
        "ic": "spiritbottle",
-       "tone": "amber"
+       "tone": "amber",
+       "img": "spirit-clear"
       },
       {
        "n": "Кизлярка — виноградная",
@@ -1964,7 +2090,8 @@
         }
        ],
        "ic": "spiritbottle",
-       "tone": "clear"
+       "tone": "clear",
+       "img": "spirit-clear"
       },
       {
        "n": "Кизлярка Традиционная",
@@ -1974,7 +2101,8 @@
        "p": 1900,
        "alcohol": true,
        "ic": "spiritbottle",
-       "tone": "clear"
+       "tone": "clear",
+       "img": "spirit-clear"
       },
       {
        "n": "Кизлярка Выдержанная",
@@ -1984,7 +2112,8 @@
        "p": 2300,
        "alcohol": true,
        "ic": "spiritbottle",
-       "tone": "clear"
+       "tone": "clear",
+       "img": "spirit-clear"
       },
       {
        "n": "Кизлярка Кизиловая",
@@ -1994,7 +2123,8 @@
        "p": 1700,
        "alcohol": true,
        "ic": "spiritbottle",
-       "tone": "clear"
+       "tone": "clear",
+       "img": "spirit-clear"
       },
       {
        "n": "Кизлярка Тутовая",
@@ -2004,7 +2134,8 @@
        "p": 1700,
        "alcohol": true,
        "ic": "spiritbottle",
-       "tone": "clear"
+       "tone": "clear",
+       "img": "spirit-clear"
       }
      ],
      "sl": "Чача / Кизлярка"
@@ -2031,7 +2162,8 @@
         }
        ],
        "ic": "spiritbottle",
-       "tone": "clear"
+       "tone": "clear",
+       "img": "vermouth"
       },
       {
        "n": "Мартини Фиеро",
@@ -2041,7 +2173,8 @@
        "p": 3900,
        "alcohol": true,
        "ic": "spiritbottle",
-       "tone": "orange"
+       "tone": "orange",
+       "img": "aperitif"
       }
      ],
      "sl": "Вермуты"
@@ -2070,7 +2203,8 @@
         "сухое"
        ],
        "ic": "flute",
-       "tone": "champagne"
+       "tone": "champagne",
+       "img": "wine-sparkling"
       },
       {
        "n": "Кубань Макитра",
@@ -2084,7 +2218,8 @@
         "полусладкое"
        ],
        "ic": "flute",
-       "tone": "champagne"
+       "tone": "champagne",
+       "img": "wine-sparkling"
       },
       {
        "n": "Монтефьоре Асти",
@@ -2098,7 +2233,8 @@
         "сладкое"
        ],
        "ic": "flute",
-       "tone": "champagne"
+       "tone": "champagne",
+       "img": "wine-sparkling"
       },
       {
        "n": "Мартини Асти",
@@ -2112,7 +2248,8 @@
         "сладкое"
        ],
        "ic": "flute",
-       "tone": "champagne"
+       "tone": "champagne",
+       "img": "wine-sparkling"
       },
       {
        "n": "Мартини Просекко",
@@ -2126,7 +2263,8 @@
         "сухое"
        ],
        "ic": "flute",
-       "tone": "champagne"
+       "tone": "champagne",
+       "img": "wine-sparkling"
       },
       {
        "n": "Абрау-Дюрсо, полусладкое",
@@ -2140,7 +2278,8 @@
         "полусладкое"
        ],
        "ic": "flute",
-       "tone": "champagne"
+       "tone": "champagne",
+       "img": "wine-sparkling"
       },
       {
        "n": "Абрау-Дюрсо, полусухое",
@@ -2154,7 +2293,8 @@
         "полусухое"
        ],
        "ic": "flute",
-       "tone": "champagne"
+       "tone": "champagne",
+       "img": "wine-sparkling"
       },
       {
        "n": "Абрау-Дюрсо Брют",
@@ -2168,7 +2308,8 @@
         "брют"
        ],
        "ic": "flute",
-       "tone": "champagne"
+       "tone": "champagne",
+       "img": "wine-sparkling"
       },
       {
        "n": "Абрау-Дюрсо Резерв, белый брют",
@@ -2182,7 +2323,8 @@
         "брют"
        ],
        "ic": "flute",
-       "tone": "champagne"
+       "tone": "champagne",
+       "img": "wine-sparkling"
       },
       {
        "n": "Абрау-Дюрсо Резерв, розовый брют",
@@ -2196,7 +2338,8 @@
         "брют"
        ],
        "ic": "flute",
-       "tone": "champagne"
+       "tone": "champagne",
+       "img": "wine-pink"
       },
       {
        "n": "Мартини Брют",
@@ -2210,7 +2353,8 @@
         "брют"
        ],
        "ic": "flute",
-       "tone": "champagne"
+       "tone": "champagne",
+       "img": "wine-sparkling"
       },
       {
        "n": "Левъ Голицынъ, полусладкое",
@@ -2224,7 +2368,8 @@
         "полусладкое"
        ],
        "ic": "flute",
-       "tone": "champagne"
+       "tone": "champagne",
+       "img": "wine-sparkling"
       },
       {
        "n": "Левъ Голицынъ, экстра брют",
@@ -2238,7 +2383,8 @@
         "экстра брют"
        ],
        "ic": "flute",
-       "tone": "champagne"
+       "tone": "champagne",
+       "img": "wine-sparkling"
       },
       {
        "n": "Левъ Голицынъ, полусухое",
@@ -2252,7 +2398,8 @@
         "полусухое"
        ],
        "ic": "flute",
-       "tone": "champagne"
+       "tone": "champagne",
+       "img": "wine-sparkling"
       },
       {
        "n": "Гаэтано Просекко Розе Экстра Драй Миллезимато",
@@ -2265,7 +2412,8 @@
         "розовое"
        ],
        "ic": "flute",
-       "tone": "champagne"
+       "tone": "champagne",
+       "img": "wine-pink"
       },
       {
        "n": "Пале де Версаль",
@@ -2279,7 +2427,8 @@
         "брют"
        ],
        "ic": "flute",
-       "tone": "champagne"
+       "tone": "champagne",
+       "img": "wine-sparkling"
       }
      ],
      "sl": "Игристое"
@@ -2300,7 +2449,8 @@
         "полусладкое"
        ],
        "ic": "wine",
-       "tone": "whitewine"
+       "tone": "whitewine",
+       "img": "wine-white"
       },
       {
        "n": "Курикано Совиньон Блан",
@@ -2314,7 +2464,8 @@
         "полусладкое"
        ],
        "ic": "wine",
-       "tone": "whitewine"
+       "tone": "whitewine",
+       "img": "wine-white"
       },
       {
        "n": "Домашнее вино, белое",
@@ -2328,7 +2479,8 @@
         "полусладкое"
        ],
        "ic": "wine",
-       "tone": "whitewine"
+       "tone": "whitewine",
+       "img": "wine-white"
       },
       {
        "n": "Совиньон Блан",
@@ -2342,7 +2494,8 @@
         "сухое"
        ],
        "ic": "wine",
-       "tone": "whitewine"
+       "tone": "whitewine",
+       "img": "wine-white"
       },
       {
        "n": "Шато Тамань Мускат",
@@ -2356,7 +2509,8 @@
         "полусладкое"
        ],
        "ic": "wine",
-       "tone": "whitewine"
+       "tone": "whitewine",
+       "img": "wine-white"
       },
       {
        "n": "Монтефьоре Бьянко",
@@ -2370,7 +2524,8 @@
         "полусухое"
        ],
        "ic": "wine",
-       "tone": "whitewine"
+       "tone": "whitewine",
+       "img": "wine-white"
       },
       {
        "n": "Мэзон Кастель Шардоне",
@@ -2384,7 +2539,8 @@
         "сухое"
        ],
        "ic": "wine",
-       "tone": "whitewine"
+       "tone": "whitewine",
+       "img": "wine-white"
       },
       {
        "n": "Боккантино Катарратто Пино Гриджио",
@@ -2398,7 +2554,8 @@
         "сухое"
        ],
        "ic": "wine",
-       "tone": "whitewine"
+       "tone": "whitewine",
+       "img": "wine-white"
       },
       {
        "n": "Эсте Эсколья Винью Верде",
@@ -2412,7 +2569,8 @@
         "полусухое"
        ],
        "ic": "wine",
-       "tone": "whitewine"
+       "tone": "whitewine",
+       "img": "wine-white"
       },
       {
        "n": "Цинандали",
@@ -2426,7 +2584,8 @@
         "сухое"
        ],
        "ic": "wine",
-       "tone": "whitewine"
+       "tone": "whitewine",
+       "img": "wine-white"
       },
       {
        "n": "Алазанская долина, белое",
@@ -2440,7 +2599,8 @@
         "полусладкое"
        ],
        "ic": "wine",
-       "tone": "whitewine"
+       "tone": "whitewine",
+       "img": "wine-white"
       },
       {
        "n": "Аниелло 006 Риверсайд Эстейт Шардоне",
@@ -2454,7 +2614,8 @@
         "сухое"
        ],
        "ic": "wine",
-       "tone": "whitewine"
+       "tone": "whitewine",
+       "img": "wine-white"
       }
      ],
      "sl": "Белое"
@@ -2475,7 +2636,8 @@
         "сухое"
        ],
        "ic": "wine",
-       "tone": "redwine"
+       "tone": "redwine",
+       "img": "wine-red"
       },
       {
        "n": "Курикано Карменер",
@@ -2489,7 +2651,8 @@
         "сухое"
        ],
        "ic": "wine",
-       "tone": "redwine"
+       "tone": "redwine",
+       "img": "wine-red"
       },
       {
        "n": "Курикано Каберне Совиньон",
@@ -2503,7 +2666,8 @@
         "полусладкое"
        ],
        "ic": "wine",
-       "tone": "redwine"
+       "tone": "redwine",
+       "img": "wine-red"
       },
       {
        "n": "Хванчкара",
@@ -2517,7 +2681,8 @@
         "полусладкое"
        ],
        "ic": "wine",
-       "tone": "redwine"
+       "tone": "redwine",
+       "img": "wine-red"
       },
       {
        "n": "Киндзмараули",
@@ -2531,7 +2696,8 @@
         "полусладкое"
        ],
        "ic": "wine",
-       "tone": "redwine"
+       "tone": "redwine",
+       "img": "wine-red"
       },
       {
        "n": "Пиросмани",
@@ -2545,7 +2711,8 @@
         "полусухое"
        ],
        "ic": "wine",
-       "tone": "redwine"
+       "tone": "redwine",
+       "img": "wine-red"
       },
       {
        "n": "Рондоне Кьянти",
@@ -2559,7 +2726,8 @@
         "сухое"
        ],
        "ic": "wine",
-       "tone": "redwine"
+       "tone": "redwine",
+       "img": "wine-red"
       },
       {
        "n": "Домашнее вино, красное",
@@ -2573,7 +2741,8 @@
         "полусладкое"
        ],
        "ic": "wine",
-       "tone": "redwine"
+       "tone": "redwine",
+       "img": "wine-red"
       },
       {
        "n": "Каберне",
@@ -2587,7 +2756,8 @@
         "сухое"
        ],
        "ic": "wine",
-       "tone": "redwine"
+       "tone": "redwine",
+       "img": "wine-red"
       },
       {
        "n": "Макитра, красное",
@@ -2601,7 +2771,8 @@
         "полусладкое"
        ],
        "ic": "wine",
-       "tone": "redwine"
+       "tone": "redwine",
+       "img": "wine-red"
       },
       {
        "n": "Торребруна Санджовезе Тоскана",
@@ -2615,7 +2786,8 @@
         "полусухое"
        ],
        "ic": "wine",
-       "tone": "redwine"
+       "tone": "redwine",
+       "img": "wine-red"
       },
       {
        "n": "Фьюжн Пино Нуар",
@@ -2629,7 +2801,8 @@
         "сухое"
        ],
        "ic": "wine",
-       "tone": "redwine"
+       "tone": "redwine",
+       "img": "wine-red"
       },
       {
        "n": "Лез Анфан Террибль Пино Нуар",
@@ -2643,7 +2816,8 @@
         "сухое"
        ],
        "ic": "wine",
-       "tone": "redwine"
+       "tone": "redwine",
+       "img": "wine-red"
       },
       {
        "n": "Мэзон Кастель Пино Нуар Пэи д’Ок",
@@ -2657,7 +2831,8 @@
         "сухое"
        ],
        "ic": "wine",
-       "tone": "redwine"
+       "tone": "redwine",
+       "img": "wine-red"
       },
       {
        "n": "Шато Ламот-Сиссак Крю Буржуа О-Медок",
@@ -2671,7 +2846,8 @@
         "сухое"
        ],
        "ic": "wine",
-       "tone": "redwine"
+       "tone": "redwine",
+       "img": "wine-red"
       },
       {
        "n": "Маркес де Абадиа Крианса",
@@ -2685,7 +2861,8 @@
         "сухое"
        ],
        "ic": "wine",
-       "tone": "redwine"
+       "tone": "redwine",
+       "img": "wine-red"
       },
       {
        "n": "Мукузани",
@@ -2699,7 +2876,8 @@
         "сухое"
        ],
        "ic": "wine",
-       "tone": "redwine"
+       "tone": "redwine",
+       "img": "wine-red"
       },
       {
        "n": "Алазанская долина, красное",
@@ -2713,7 +2891,8 @@
         "полусладкое"
        ],
        "ic": "wine",
-       "tone": "redwine"
+       "tone": "redwine",
+       "img": "wine-red"
       },
       {
        "n": "Поло Пампа Мальбек — Сира",
@@ -2727,7 +2906,8 @@
         "сухое"
        ],
        "ic": "wine",
-       "tone": "redwine"
+       "tone": "redwine",
+       "img": "wine-red"
       },
       {
        "n": "Аниелло Соил Корте де Мальбек",
@@ -2741,7 +2921,8 @@
         "сухое"
        ],
        "ic": "wine",
-       "tone": "redwine"
+       "tone": "redwine",
+       "img": "wine-red"
       },
       {
        "n": "Кинта Санта Круз",
@@ -2755,7 +2936,8 @@
         "полусладкое"
        ],
        "ic": "wine",
-       "tone": "redwine"
+       "tone": "redwine",
+       "img": "wine-red"
       },
       {
        "n": "Конти д’Арко Каберне Совиньон Трентино",
@@ -2769,7 +2951,8 @@
         "сухое"
        ],
        "ic": "wine",
-       "tone": "redwine"
+       "tone": "redwine",
+       "img": "wine-red"
       }
      ],
      "sl": "Красное"
@@ -2790,7 +2973,8 @@
         "полусухое"
        ],
        "ic": "wine",
-       "tone": "cherry"
+       "tone": "cherry",
+       "img": "wine-rose"
       }
      ]
     },
@@ -2806,7 +2990,8 @@
        "p": 1900,
        "alcohol": true,
        "ic": "shot",
-       "tone": "clear"
+       "tone": "clear",
+       "img": "tequila"
       },
       {
        "n": "Джин с тоником",
@@ -2816,7 +3001,8 @@
        "p": 550,
        "alcohol": true,
        "ic": "cocktail",
-       "tone": "tonic"
+       "tone": "tonic",
+       "img": "tonic"
       },
       {
        "n": "Виски-кола",
@@ -2826,7 +3012,8 @@
        "p": 500,
        "alcohol": true,
        "ic": "cocktail",
-       "tone": "cola"
+       "tone": "cola",
+       "img": "cola"
       },
       {
        "n": "Текила Санрайз",
@@ -2837,7 +3024,8 @@
        "alcohol": true,
        "nw": true,
        "ic": "cocktail",
-       "tone": "orange"
+       "tone": "orange",
+       "img": "sunrise"
       },
       {
        "n": "Мартини Фиеро Тоник",
@@ -2848,7 +3036,8 @@
        "alcohol": true,
        "nw": true,
        "ic": "cocktail",
-       "tone": "orange"
+       "tone": "orange",
+       "img": "spritz"
       },
       {
        "n": "Ягер Орандж",
@@ -2858,7 +3047,8 @@
        "p": 650,
        "alcohol": true,
        "ic": "cocktail",
-       "tone": "orange"
+       "tone": "orange",
+       "img": "orange"
       },
       {
        "n": "Закат ведьмы",
@@ -2868,7 +3058,8 @@
        "p": 650,
        "alcohol": true,
        "ic": "cocktail",
-       "tone": "cherry"
+       "tone": "cherry",
+       "img": "cola"
       },
       {
        "n": "Б-53",
@@ -2878,7 +3069,8 @@
        "p": 400,
        "alcohol": true,
        "ic": "shot",
-       "tone": "coffee"
+       "tone": "coffee",
+       "img": "layered"
       },
       {
        "n": "Апероль Шприц",
@@ -2888,7 +3080,8 @@
        "p": 650,
        "alcohol": true,
        "ic": "cocktail",
-       "tone": "orange"
+       "tone": "orange",
+       "img": "spritz"
       },
       {
        "n": "Голубая лагуна",
@@ -2898,7 +3091,8 @@
        "p": 500,
        "alcohol": true,
        "ic": "cocktail",
-       "tone": "water"
+       "tone": "water",
+       "img": "blue"
       },
       {
        "n": "Космополитен",
@@ -2908,7 +3102,8 @@
        "p": 550,
        "alcohol": true,
        "ic": "cocktail",
-       "tone": "berry"
+       "tone": "berry",
+       "img": "cosmo"
       }
      ],
      "sl": "Коктейли"
@@ -3677,6 +3872,28 @@
        "ic": "plate",
        "img": "raznosoly",
        "illustrated": true
+      },
+      {
+       "n": "Фруктовая нарезка",
+       "pos": "Фруктовая нарезка",
+       "d": "Апельсин, банан, виноград, киви, яблоко",
+       "w": "400 г",
+       "p": 550,
+       "alcohol": false,
+       "ic": "plate",
+       "illustrated": true,
+       "img": "fruit-platter"
+      },
+      {
+       "n": "Сырное ассорти",
+       "pos": "Сырное ассорти",
+       "d": "Сыр бри, пармезан, чеддер, мраморный сыр, зелёный и красный виноград, грецкий орех, мёд",
+       "w": "272 г",
+       "p": 1200,
+       "alcohol": false,
+       "ic": "plate",
+       "illustrated": true,
+       "img": "cheese-platter"
       }
      ],
      "sl": "Закуски"
@@ -3980,6 +4197,39 @@
        "img": "caesar_shrimp",
        "illustrated": true,
        "promo2026": true
+      },
+      {
+       "n": "Оливье с бужениной",
+       "pos": "Оливье с бужениной",
+       "d": "Буженина из свиной шеи, картофель, морковь, маринованные огурцы, зелёный горошек, яйцо, свежая зелень, чеснок, майонез",
+       "w": "255 г",
+       "p": 400,
+       "alcohol": false,
+       "ic": "plate",
+       "illustrated": true,
+       "img": "olivier-buzhenina"
+      },
+      {
+       "n": "Сельдь под шубой",
+       "pos": "Сельдь под шубой",
+       "d": "Солёная сельдь, картофель, свёкла, морковь, яйцо, репчатый и зелёный лук, сыр пармезан, свежая зелень, майонез",
+       "w": "227 г",
+       "p": 550,
+       "alcohol": false,
+       "ic": "plate",
+       "illustrated": true,
+       "img": "herring-under-fur-coat"
+      },
+      {
+       "n": "Изумрудный салат",
+       "pos": "Изумрудный салат",
+       "d": "Слоёный салат с куриной грудкой, сыром, яйцом, морковью, нежным белым соусом и свежим киви",
+       "w": "250 г",
+       "p": 500,
+       "alcohol": false,
+       "ic": "plate",
+       "illustrated": true,
+       "img": "emerald-salad"
       }
      ],
      "sl": "Салаты"
@@ -4209,6 +4459,17 @@
        "ic": "julienne",
        "img": "julienne_chicken",
        "illustrated": true
+      },
+      {
+       "n": "Овощи гриль на углях",
+       "pos": "Овощи гриль на углях",
+       "d": "Баклажаны, кабачки, болгарский перец и шампиньоны, обжаренные на углях",
+       "w": "240 г",
+       "p": 600,
+       "alcohol": false,
+       "ic": "plate",
+       "illustrated": true,
+       "img": "grilled-vegetables"
       }
      ],
      "sl": "Горячее"
@@ -4415,7 +4676,7 @@
    "illustrated": true
   }
  ],
- "updated": "2026-12-22",
+ "updated": "2026-12-24",
  "ar": {
   "logo": 1.02,
   "herobg": 1.0,
@@ -4524,7 +4785,43 @@
   "strawberry_cheesecake": 1.776,
   "black_forest": 1.776,
   "nabeer_weizberg": 1.0,
-  "rich_tonic": 1.0
+  "rich_tonic": 1.0,
+  "fruit-platter": 1.0,
+  "cheese-platter": 1.0,
+  "grilled-vegetables": 1.0,
+  "olivier-buzhenina": 1.0,
+  "herring-under-fur-coat": 1.0,
+  "emerald-salad": 1.0,
+  "beer-wheat": 1.0,
+  "beer-dark": 1.0,
+  "beer-light": 1.0,
+  "beer-amber-ipa": 1.0,
+  "beer-cherry": 1.0,
+  "cider-apple": 1.0,
+  "beer-tomato": 1.0,
+  "beer-tropical": 1.0,
+  "spirit-clear": 1.0,
+  "whiskey": 1.0,
+  "brandy": 1.0,
+  "rum": 1.0,
+  "tequila": 1.0,
+  "bitter": 1.0,
+  "aperitif": 1.0,
+  "cream-liqueur": 1.0,
+  "vermouth": 1.0,
+  "wine-sparkling": 1.0,
+  "wine-pink": 1.0,
+  "wine-white": 1.0,
+  "wine-red": 1.0,
+  "wine-rose": 1.0,
+  "tonic": 1.0,
+  "cola": 1.0,
+  "sunrise": 1.0,
+  "spritz": 1.0,
+  "orange": 1.0,
+  "layered": 1.0,
+  "blue": 1.0,
+  "cosmo": 1.0
  },
- "total": 304
+ "total": 310
 }

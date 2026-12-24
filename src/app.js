@@ -133,7 +133,7 @@ function picture(item,full=false) {
   if (!item.img) return vessel(item.tone,VESSELS[item.ic]);
   const key = item.img;
   const src = full ? IMG[key] : (THUMBS[key] || IMG[key]);
-  return `<img class="photo-${item.img}" alt="" src="${src}" loading="${full?'eager':'lazy'}" decoding="async">`;
+  return `<img class="photo-${item.img}" alt="${esc(item.n)}" src="${src}" loading="${full?'eager':'lazy'}" decoding="async">`;
 }
 function priceDetails(item,showPack=false) {
   if (item.v) return item.v.map(option=>`<span class="cost"><span>${esc(join([option.w,showPack && option.pack]))}</span><b>${money(option.p)}</b></span>`).join('');
