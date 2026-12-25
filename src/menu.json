@@ -3454,6 +3454,19 @@
        "pack": "Бутылка"
       },
       {
+       "n": "Сок Rich яблоко",
+       "pos": "Сок Rich яблоко 1 л",
+       "d": "Яблочный сок Rich (1 л).",
+       "w": "1 л",
+       "p": 450,
+       "alcohol": false,
+       "ic": "juice",
+       "tone": "cider",
+       "img": "rich-apple-juice",
+       "illustrated": true,
+       "pack": "Пакет"
+      },
+      {
        "n": "Томатный сок",
        "pos": "Сок томатный",
        "d": "Томатный сок.",
@@ -4470,6 +4483,28 @@
        "ic": "plate",
        "illustrated": true,
        "img": "grilled-vegetables"
+      },
+      {
+       "n": "Форель",
+       "pos": "Форель",
+       "d": "Форель, лимон, свежая зелень.",
+       "w": "150 г",
+       "p": 890,
+       "alcohol": false,
+       "ic": "plate",
+       "img": "trout-150g",
+       "illustrated": true
+      },
+      {
+       "n": "Стейк форели",
+       "pos": "Стейк форели",
+       "d": "Форель, фасоль стручковая, свежая зелень.",
+       "w": "350 г",
+       "p": 1200,
+       "alcohol": false,
+       "ic": "plate",
+       "img": "trout-steak-350g",
+       "illustrated": true
       }
      ],
      "sl": "Горячее"
@@ -4676,7 +4711,7 @@
    "illustrated": true
   }
  ],
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "ar": {
   "logo": 1.02,
   "herobg": 1.0,
@@ -4821,7 +4856,10 @@
   "orange": 1.0,
   "layered": 1.0,
   "blue": 1.0,
-  "cosmo": 1.0
+  "cosmo": 1.0,
+  "rich-apple-juice": 1.0,
+  "trout-150g": 1.0,
+  "trout-steak-350g": 1.0
  },
- "total": 310
+ "total": 313
 }
