@@ -71,7 +71,7 @@ function register(group, section) {
     const slug = norm(item.n).replaceAll(' ', '-');
     const id = group.id + '-' + slug;
     if (byKey.has(id)) throw Error('Повтор позиции ' + id);
-    const note = join([title,group.g === title ? '' : group.g]);
+    const note = item.subcategory || join([title,group.g === title ? '' : group.g]);
     const pack=item.pack || (category==='bottled' ? ({can:'Банка',bottle:'Бутылка'}[item.ic] || '') : '');
     const taste=[...(item.s||[])].map(x=>({'фильтр.':'фильтрованное','нефильтр.':'нефильтрованное','неосветл.':'неосветлённое','пастериз.':'пастеризованное','непастериз.':'непастеризованное'})[x]||x);
     Object.assign(item,{pack,taste});

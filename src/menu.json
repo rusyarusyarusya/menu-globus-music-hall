@@ -3907,6 +3907,19 @@
        "ic": "plate",
        "illustrated": true,
        "img": "cheese-platter"
+      },
+      {
+       "n": "Форель",
+       "pos": "Форель",
+       "d": "Форель, лимон, свежая зелень.",
+       "w": "150 г",
+       "p": 890,
+       "alcohol": false,
+       "ic": "plate",
+       "img": "trout-150g",
+       "illustrated": true,
+       "subcategory": "Холодные закуски",
+       "oldId": "hotdishes-форель"
       }
      ],
      "sl": "Закуски"
@@ -4483,17 +4496,6 @@
        "ic": "plate",
        "illustrated": true,
        "img": "grilled-vegetables"
-      },
-      {
-       "n": "Форель",
-       "pos": "Форель",
-       "d": "Форель, лимон, свежая зелень.",
-       "w": "150 г",
-       "p": 890,
-       "alcohol": false,
-       "ic": "plate",
-       "img": "trout-150g",
-       "illustrated": true
       },
       {
        "n": "Стейк форели",
